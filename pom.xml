@@ -120,8 +120,8 @@
         <version>3.7.0</version>
         <configuration>
           <optimize>true</optimize>
-          <source>11</source>
-          <target>11</target>
+          <source>25</source>
+          <target>25</target>
         </configuration>
       </plugin>
       <plugin>
